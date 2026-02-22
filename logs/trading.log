@@ -193,3 +193,29 @@ Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "li
 --- Cycle Summary ---
 2026-02-22 15:25:24 - BybitQuant - INFO - Total Positions: 2
 2026-02-22 15:25:24 - BybitQuant - INFO - Total Unrealized PnL: $5940.15
+2026-02-22 15:26:12 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:26:12 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:26:12
+2026-02-22 15:26:12 - BybitQuant - INFO - ========================================
+2026-02-22 15:26:12 - BybitQuant - INFO - Account Balance: $19,763.67 USDT
+2026-02-22 15:26:13 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5936.86 (7.41%)
+2026-02-22 15:26:13 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:26:13 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:26:17 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: SENTIMENT_REV | Signal: OPEN_SHORT
+2026-02-22 15:26:17 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'SENTIMENT_REV', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 268500.0, 'take_profit': 254000.0, 'reason': 'Long/Short ratio at extreme bullish level (1.54), RSI severely overbought (80.9), strong 24h rally (+12.07%) with accelerating price action, whale sentiment long but market likely overheated — contrarian short opportunity'}
+2026-02-22 15:26:18 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:26:18).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "269847.64999999997", "takeProfit": "255368.02"}.
+2026-02-22 15:26:18 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:26:18 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:26:18 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:26:22 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:26:22 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.82, 'stop_loss': 106740.0, 'take_profit': 105200.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish crossover (MACD < signal), price flat after strong 24h rally, negative news sentiment, and long/short ratio elevated (1.46) suggesting potential exhaustion of bullish momentum'}
+2026-02-22 15:26:23 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:26:23).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:26:23 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:26:23 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:26:24 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:26:24 - BybitQuant - INFO - Total Unrealized PnL: $5936.35
