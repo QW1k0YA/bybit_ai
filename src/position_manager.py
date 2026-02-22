@@ -233,9 +233,9 @@ class PositionManager:
             result["message"] = "Invalid position size"
             return result
 
-        # For hedge mode: always specify positionIdx
-        # 1 = Buy side (long), 2 = Sell side (short)
-        position_idx = 1 if side == "Buy" else 2
+        # For hedge mode: do NOT specify positionIdx when opening new position
+        # Bybit will automatically create the position on the correct side
+        # positionIdx is only needed when you have existing positions in hedge mode
 
         # Place order
         order_result = self.client.place_order(
@@ -245,7 +245,6 @@ class PositionManager:
             qty=str(position_size),
             stop_loss=str(signal.stop_loss) if signal.stop_loss else None,
             take_profit=str(signal.take_profit) if signal.take_profit else None,
-            position_idx=position_idx,
         )
 
         if order_result:
@@ -280,8 +279,8 @@ class PositionManager:
 
         # Add 50% of original position size
         add_size = position.size * 0.5
-        
-        # For hedge mode: always specify positionIdx
+
+        # For hedge mode: specify positionIdx to add to the correct side
         position_idx = 1 if side == "Buy" else 2
 
         order_result = self.client.place_order(
@@ -323,6 +322,7 @@ class PositionManager:
         opposite_side = "Sell" if position.is_long else "Buy"
         
         # For hedge mode: positionIdx matches the position side being reduced
+        # (we're closing part of the existing position)
         position_idx = 1 if position.is_long else 2
 
         order_result = self.client.place_order(

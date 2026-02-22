@@ -1186,3 +1186,37 @@ Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "li
 --- Cycle Summary ---
 2026-02-22 15:25:59 - BybitQuant - INFO - Total Positions: 2
 2026-02-22 15:25:59 - BybitQuant - INFO - Total Unrealized PnL: $5937.65
+2026-02-22 15:58:30 - BybitQuant - INFO - BybitClient initialized (testnet=True, category=linear, api_key=Wari...VYrK)
+2026-02-22 15:58:30 - BybitQuant - INFO - Testing API connection...
+2026-02-22 15:58:31 - BybitQuant - INFO - [OK] API connection successful! BTCUSDT last price: 269121.0
+2026-02-22 15:58:31 - BybitQuant - INFO - Loaded AI system prompt from D:\biance\testdemo002\prompts\ai_system_prompt.txt
+2026-02-22 15:58:31 - BybitQuant - INFO - All components initialized
+2026-02-22 15:58:31 - BybitQuant - INFO - ============================================================
+2026-02-22 15:58:31 - BybitQuant - INFO - Bybit Quantitative Trading System Initialized
+2026-02-22 15:58:31 - BybitQuant - INFO - ============================================================
+2026-02-22 15:58:31 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:58:31 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:58:31
+2026-02-22 15:58:31 - BybitQuant - INFO - ========================================
+2026-02-22 15:58:31 - BybitQuant - INFO - Account Balance: $19,729.91 USDT
+2026-02-22 15:58:31 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5971.42 (8.43%)
+2026-02-22 15:58:31 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:58:32 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:58:35 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:58:35 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 272500.0, 'take_profit': 262000.0, 'reason': 'RSI at extreme overbought level (99.3), indicating high probability of mean reversion; price has rallied 4.18% in 24h with no bearish sentiment confirmation, making RSI_MEAN the highest-probability contrarian short setup'}
+2026-02-22 15:58:36 - BybitQuant - INFO - Order placed: Sell 0.007 BTCUSDT @ MARKET
+2026-02-22 15:58:36 - BybitQuant - INFO - [BTCUSDT] OPEN SELL - Size: 0.007331242862481932 | Price: 269121.0 | SL: 277194.63 | TP: 258356.16 | Reason: AI Selected: RSI at extreme overbought level (99.3), indicating high probability of mean reversion; price has rallied 4.18% in 24h with no bearish sentiment confirmation, making RSI_MEAN the highest-probability contrarian short setup
+2026-02-22 15:58:36 - BybitQuant - INFO - Execution Result: Opened Sell 0.007331242862481932 BTCUSDT @ 269121.0
+2026-02-22 15:58:36 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:58:37 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:58:41 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:58:41 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.82, 'stop_loss': 107270.44, 'take_profit': 104084.01, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish crossover (MACD < signal), negative news sentiment, and flat price action after 24h rally suggest exhaustion and mean reversion potential. Long/short ratio (1.48) shows bullish crowding but not yet extreme; RSI overshoot is strongest signal.'}
+2026-02-22 15:58:41 - BybitQuant - INFO - Order placed: Sell 0.02 ETHUSDT @ MARKET
+2026-02-22 15:58:41 - BybitQuant - INFO - [ETHUSDT] OPEN SELL - Size: 0.018576611204560545 | Price: 106208.36 | SL: 109394.61080000001 | TP: 101960.0256 | Reason: AI Selected: RSI at extreme overbought level (100.0), MACD bearish crossover (MACD < signal), negative news sentiment, and flat price action after 24h rally suggest exhaustion and mean reversion potential. Long/short ratio (1.48) shows bullish crowding but not yet extreme; RSI overshoot is strongest signal.
+2026-02-22 15:58:41 - BybitQuant - INFO - Execution Result: Opened Sell 0.018576611204560545 ETHUSDT @ 106208.36
+2026-02-22 15:58:41 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:58:42 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:58:42 - BybitQuant - INFO - Total Unrealized PnL: $5963.17
