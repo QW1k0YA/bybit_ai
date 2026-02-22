@@ -1,0 +1,62 @@
+# Bybit Quantitative Trading System Configuration
+
+bybit:
+  testnet: true                          # true = testnet, false = mainnet
+  api_key: "WariAYhxOEtKUiVYrK"            # Replace with your API key
+  secret_key: "tgTUGfiaEXfVjd86xeYer4jBHFe8eWA5kjuH"      # Replace with your API secret
+  category: "linear"                     # linear (USDT perpetual) or inverse
+
+trading:
+  interval: 60                           # Execution interval in seconds
+  symbols: ["BTCUSDT", "ETHUSDT"]        # Trading pairs to monitor
+  default_leverage: 5                    # Default leverage for positions
+  risk_per_trade: 0.01                   # Risk per trade (1% of account)
+  max_position_size: 0.1                 # Max position size in base currency
+  stop_loss_pct: 0.02                    # Default stop loss percentage (2%)
+  take_profit_pct: 0.03                  # Default take profit percentage (3%)
+
+data:
+  kline_interval: "15"                   # K-line interval: 1,3,5,15,30,60,120,240,360,720,D,W,M
+  kline_limit: 200                       # Number of candles to fetch
+  news_api_key: "YOUR_NEWS_API_KEY"      # NewsAPI key (optional)
+  sentiment_source: "mock"               # mock or real
+
+ai:
+  enabled: true                          # Enable AI decision making
+  model: "qwen-plus"                     # LLM model to use
+  api_key: "sk-91551366404549439b6a5f89cf37bde2"  # OpenAI/LLM API key
+  endpoint: "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions"
+  prompt_file: "prompts/ai_system_prompt.txt"
+  mode: "SELECT"                         # SELECT (choose strategy) or CONFIG (adjust params)
+  temperature: 0.2                       # Low temperature for consistent output
+
+logging:
+  level: "INFO"                          # DEBUG, INFO, WARNING, ERROR
+  file: "logs/trading.log"
+  console_output: true                   # Also log to console
+
+strategies:
+  # Enable/disable specific strategies
+  enabled:
+    - "MA_CROSS"
+    - "RSI_MEAN"
+    - "MACD_TREND"
+    - "BOLLINGER"
+    - "SENTIMENT_REV"
+  
+  # Strategy-specific parameters (optional overrides)
+  params:
+    MA_CROSS:
+      fast_period: 5
+      slow_period: 20
+    RSI_MEAN:
+      rsi_period: 14
+      overbought: 70
+      oversold: 30
+    MACD_TREND:
+      fast_period: 12
+      slow_period: 26
+      signal_period: 9
+    BOLLINGER:
+      period: 20
+      std_dev: 2.0

@@ -1,0 +1,195 @@
+2026-02-22 15:15:38 - BybitQuant - INFO - BybitClient initialized (testnet=True, category=linear, api_key=Wari...VYrK)
+2026-02-22 15:15:38 - BybitQuant - INFO - Testing API connection...
+2026-02-22 15:15:39 - BybitQuant - INFO - [OK] API connection successful! BTCUSDT last price: 261168.0
+2026-02-22 15:15:39 - BybitQuant - INFO - Loaded AI system prompt from prompts\ai_system_prompt.txt
+2026-02-22 15:15:39 - BybitQuant - INFO - All components initialized
+2026-02-22 15:15:39 - BybitQuant - INFO - ============================================================
+2026-02-22 15:15:39 - BybitQuant - INFO - Bybit Quantitative Trading System Initialized
+2026-02-22 15:15:39 - BybitQuant - INFO - ============================================================
+2026-02-22 15:15:39 - BybitQuant - INFO - Starting trading system with 60s interval
+2026-02-22 15:15:39 - BybitQuant - INFO - Symbols: ['BTCUSDT', 'ETHUSDT']
+2026-02-22 15:15:39 - BybitQuant - INFO - AI Enabled: True
+2026-02-22 15:15:39 - BybitQuant - INFO - Enabled Strategies: ['MA_CROSS', 'RSI_MEAN', 'MACD_TREND', 'BOLLINGER', 'SENTIMENT_REV']
+2026-02-22 15:15:39 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:15:39 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:15:39
+2026-02-22 15:15:39 - BybitQuant - INFO - ========================================
+2026-02-22 15:15:39 - BybitQuant - INFO - Account Balance: $19,807.32 USDT
+2026-02-22 15:15:40 - BybitQuant - INFO - Open Positions: 1 | Total PnL: $5979.75 (17.25%)
+2026-02-22 15:15:40 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:15:41 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:15:44 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:15:44 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.72, 'stop_loss': 265000.0, 'take_profit': 252000.0, 'reason': 'RSI at 80.4 indicates strong overbought condition, suggesting mean reversion likely; price has rallied 11.18% in 24h with recent acceleration, increasing reversal risk despite bullish MACD and positive sentiment'}
+2026-02-22 15:16:56 - BybitQuant - INFO - Order placed: Sell 0.008 BTCUSDT @ MARKET
+2026-02-22 15:17:02 - BybitQuant - INFO - [BTCUSDT] OPEN SELL - Size: 0.007584128462449459 | Price: 261168.0 | SL: 269003.04 | TP: 250721.28 | Reason: AI Selected: RSI at 80.4 indicates strong overbought condition, suggesting mean reversion likely; price has rallied 11.18% in 24h with recent acceleration, increasing reversal risk despite bullish MACD and positive sentiment
+2026-02-22 15:17:42 - BybitQuant - INFO - Execution Result: Opened Sell 0.007584128462449459 BTCUSDT @ 261168.0
+2026-02-22 15:17:47 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:20:59 - BybitQuant - INFO - BybitClient initialized (testnet=True, category=linear, api_key=Wari...VYrK)
+2026-02-22 15:20:59 - BybitQuant - INFO - Testing API connection...
+2026-02-22 15:21:00 - BybitQuant - INFO - [OK] API connection successful! BTCUSDT last price: 263266.0
+2026-02-22 15:21:00 - BybitQuant - INFO - Loaded AI system prompt from prompts\ai_system_prompt.txt
+2026-02-22 15:21:00 - BybitQuant - INFO - All components initialized
+2026-02-22 15:21:00 - BybitQuant - INFO - ============================================================
+2026-02-22 15:21:00 - BybitQuant - INFO - Bybit Quantitative Trading System Initialized
+2026-02-22 15:21:00 - BybitQuant - INFO - ============================================================
+2026-02-22 15:21:00 - BybitQuant - INFO - Starting trading system with 60s interval
+2026-02-22 15:21:00 - BybitQuant - INFO - Symbols: ['BTCUSDT', 'ETHUSDT']
+2026-02-22 15:21:00 - BybitQuant - INFO - AI Enabled: True
+2026-02-22 15:21:00 - BybitQuant - INFO - Enabled Strategies: ['MA_CROSS', 'RSI_MEAN', 'MACD_TREND', 'BOLLINGER', 'SENTIMENT_REV']
+2026-02-22 15:21:00 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:21:00 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:21:00
+2026-02-22 15:21:00 - BybitQuant - INFO - ========================================
+2026-02-22 15:21:00 - BybitQuant - INFO - Account Balance: $19,793.11 USDT
+2026-02-22 15:21:01 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5966.36 (8.12%)
+2026-02-22 15:21:01 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:21:02 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:21:05 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:21:05 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.72, 'stop_loss': 267500.0, 'take_profit': 255000.0, 'reason': 'RSI at 80.9 indicates strong overbought condition, suggesting mean reversion potential; price has rallied 12% in 24h with accelerating momentum but no extreme sentiment (LS ratio = 1.08, neutral news/whales), making RSI_MEAN the highest-probability contrarian short setup'}
+2026-02-22 15:21:06 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:21:06).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "271163.98", "takeProfit": "252735.36"}.
+2026-02-22 15:21:06 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:21:06 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:21:07 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:21:11 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:21:11 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.82, 'stop_loss': 106740.0, 'take_profit': 105150.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish crossover (MACD < signal), price flat after 24h rally, negative news sentiment, and long/short ratio near bullish extreme (1.49) suggesting potential sentiment reversal'}
+2026-02-22 15:21:11 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:21:11).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:21:12 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:21:12 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:21:12 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:21:12 - BybitQuant - INFO - Total Unrealized PnL: $5965.86
+2026-02-22 15:22:12 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:22:12 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:22:12
+2026-02-22 15:22:12 - BybitQuant - INFO - ========================================
+2026-02-22 15:22:12 - BybitQuant - INFO - Account Balance: $19,788.93 USDT
+2026-02-22 15:22:13 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5962.99 (8.23%)
+2026-02-22 15:22:13 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:22:13 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:22:17 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:22:17 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.72, 'stop_loss': 267500.0, 'take_profit': 255000.0, 'reason': 'RSI at 80.9 indicates strong overbought condition, price has rallied 12% in 24h with accelerating momentum; MA5 and MA20 are well separated but RSI divergence suggests near-term exhaustion; neutral sentiment and balanced long/short ratio support mean reversion play'}
+2026-02-22 15:22:18 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:22:18).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "271163.98", "takeProfit": "252735.36"}.
+2026-02-22 15:22:18 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:22:18 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:22:19 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:22:22 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:22:22 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 106740.0, 'take_profit': 105200.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish (MACD < signal line), price flat but with 24h rally exhaustion; no bullish momentum confirmation, ideal for RSI mean-reversion short'}
+2026-02-22 15:22:23 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:22:23).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:22:23 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:22:23 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:22:24 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:22:24 - BybitQuant - INFO - Total Unrealized PnL: $5961.97
+2026-02-22 15:22:36 - BybitQuant - INFO - BybitClient initialized (testnet=True, category=linear, api_key=Wari...VYrK)
+2026-02-22 15:22:36 - BybitQuant - INFO - Testing API connection...
+2026-02-22 15:22:37 - BybitQuant - INFO - [OK] API connection successful! BTCUSDT last price: 264056.0
+2026-02-22 15:22:37 - BybitQuant - INFO - Loaded AI system prompt from prompts\ai_system_prompt.txt
+2026-02-22 15:22:37 - BybitQuant - INFO - All components initialized
+2026-02-22 15:22:37 - BybitQuant - INFO - ============================================================
+2026-02-22 15:22:37 - BybitQuant - INFO - Bybit Quantitative Trading System Initialized
+2026-02-22 15:22:37 - BybitQuant - INFO - ============================================================
+2026-02-22 15:22:37 - BybitQuant - INFO - Starting trading system with 60s interval
+2026-02-22 15:22:37 - BybitQuant - INFO - Symbols: ['BTCUSDT', 'ETHUSDT']
+2026-02-22 15:22:37 - BybitQuant - INFO - AI Enabled: True
+2026-02-22 15:22:37 - BybitQuant - INFO - Enabled Strategies: ['MA_CROSS', 'RSI_MEAN', 'MACD_TREND', 'BOLLINGER', 'SENTIMENT_REV']
+2026-02-22 15:22:37 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:22:37 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:22:37
+2026-02-22 15:22:37 - BybitQuant - INFO - ========================================
+2026-02-22 15:22:37 - BybitQuant - INFO - Account Balance: $19,786.95 USDT
+2026-02-22 15:22:38 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5961.17 (7.97%)
+2026-02-22 15:22:38 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:22:38 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:22:42 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:22:42 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 267500.0, 'take_profit': 254000.0, 'reason': 'RSI at 81.1 indicates strong overbought condition, price has rallied 12.41% in 24h with accelerating momentum; MA5 and MA20 are well separated but RSI extreme suggests near-term mean reversion likely; long/short ratio (1.39) and positive news sentiment add contrarian weight for short'}
+2026-02-22 15:23:12 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:23:12 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:23:12
+2026-02-22 15:23:12 - BybitQuant - INFO - ========================================
+2026-02-22 15:23:12 - BybitQuant - INFO - Account Balance: $19,784.30 USDT
+2026-02-22 15:23:13 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5958.32 (7.67%)
+2026-02-22 15:23:13 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:23:13 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:23:17 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:23:17 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 267500.0, 'take_profit': 255000.0, 'reason': 'RSI at 80.9 indicates strong overbought condition, price has rallied 12% in 24h with accelerating momentum; MA5 well above MA20 confirms extended move, increasing mean reversion probability. Long/short ratio of 1.40 shows bullish skew but not extreme, making RSI divergence the highest-probability reversal signal.'}
+2026-02-22 15:23:18 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:23:18).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "271163.98", "takeProfit": "252735.36"}.
+2026-02-22 15:23:19 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:23:19 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:23:19 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:23:22 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:23:22 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 106520.0, 'take_profit': 105400.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish (MACD < signal line), price flat but with 24h rally exhaustion; MA5 slightly above MA20 suggests weakening uptrend. RSI mean reversion strategy appropriate for reversal at extreme.'}
+2026-02-22 15:23:23 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:23:23).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:23:24 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:23:24 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:23:24 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:23:24 - BybitQuant - INFO - Total Unrealized PnL: $5956.76
+2026-02-22 15:23:26 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:22:50).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.007", "positionIdx": 2, "stopLoss": "271977.68", "takeProfit": "253493.75999999998"}.
+2026-02-22 15:24:12 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:24:12 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:24:12
+2026-02-22 15:24:12 - BybitQuant - INFO - ========================================
+2026-02-22 15:24:12 - BybitQuant - INFO - Account Balance: $19,777.46 USDT
+2026-02-22 15:24:13 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5950.04 (7.57%)
+2026-02-22 15:24:13 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:24:13 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:24:17 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:24:17 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 267500.0, 'take_profit': 255000.0, 'reason': 'RSI at 80.9 indicates strong overbought condition, price has rallied 12% in 24h with diminishing momentum; MA5 and MA20 are well separated but RSI divergence suggests exhaustion; neutral whale sentiment and negative news score support contrarian short entry'}
+2026-02-22 15:24:18 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:24:18).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "271163.98", "takeProfit": "252735.36"}.
+2026-02-22 15:24:18 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:24:18 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:24:19 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:24:22 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:24:22 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 106840.0, 'take_profit': 105200.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish (MACD < signal line), price flat after strong 24h rally, and long/short ratio elevated (1.38) suggesting potential exhaustion; RSI mean reversion signals short entry'}
+2026-02-22 15:24:23 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:24:23).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:24:23 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:24:23 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:24:24 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:24:24 - BybitQuant - INFO - Total Unrealized PnL: $5948.42
+2026-02-22 15:25:12 - BybitQuant - INFO - 
+========================================
+2026-02-22 15:25:12 - BybitQuant - INFO - Trading Cycle: 2026-02-22 15:25:12
+2026-02-22 15:25:12 - BybitQuant - INFO - ========================================
+2026-02-22 15:25:12 - BybitQuant - INFO - Account Balance: $19,768.50 USDT
+2026-02-22 15:25:13 - BybitQuant - INFO - Open Positions: 2 | Total PnL: $5941.71 (7.46%)
+2026-02-22 15:25:13 - BybitQuant - INFO - 
+--- Processing BTCUSDT ---
+2026-02-22 15:25:14 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:25:17 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:25:17 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.72, 'stop_loss': 267500.0, 'take_profit': 254000.0, 'reason': 'RSI at 80.9 indicates strong overbought condition, price has rallied 12% in 24h with accelerating momentum; MA5 and MA20 are both well below current price but RSI divergence suggests exhaustion; neutral sentiment and lack of extreme long/short ratio support mean reversion over trend continuation'}
+2026-02-22 15:25:18 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:25:18).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "BTCUSDT", "side": "Sell", "orderType": "Market", "qty": "0.008", "positionIdx": 2, "stopLoss": "271163.98", "takeProfit": "252735.36"}.
+2026-02-22 15:25:18 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:25:18 - BybitQuant - INFO - 
+--- Processing ETHUSDT ---
+2026-02-22 15:25:19 - BybitQuant - INFO - AI is analyzing market data...
+2026-02-22 15:25:22 - BybitQuant - INFO - AI Decision: SELECT_STRATEGY | Strategy: RSI_MEAN | Signal: OPEN_SHORT
+2026-02-22 15:25:22 - BybitQuant - INFO - AI Decision: {'decision': 'SELECT_STRATEGY', 'strategy_name': 'RSI_MEAN', 'signal': 'OPEN_SHORT', 'confidence': 0.78, 'stop_loss': 106520.0, 'take_profit': 105200.0, 'reason': 'RSI at extreme overbought level (100.0), MACD bearish crossover (MACD < signal), price flat but with positive news saturation and whale long positioning suggesting exhaustion; RSI mean reversion strategy optimal for shorting into overbought condition'}
+2026-02-22 15:25:23 - BybitQuant - ERROR - Place order error: position idx not match position mode (ErrCode: 10001) (ErrTime: 07:25:23).
+Request → POST https://api-testnet.bybit.com/v5/order/create: {"category": "linear", "symbol": "ETHUSDT", "side": "Sell", "orderType": "Market", "qty": "0.02", "positionIdx": 2, "stopLoss": "109394.61080000001", "takeProfit": "101960.0256"}.
+2026-02-22 15:25:23 - BybitQuant - INFO - Execution Result: Order failed
+2026-02-22 15:25:23 - BybitQuant - INFO - 
+--- Cycle Summary ---
+2026-02-22 15:25:24 - BybitQuant - INFO - Total Positions: 2
+2026-02-22 15:25:24 - BybitQuant - INFO - Total Unrealized PnL: $5940.15
